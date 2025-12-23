@@ -1,0 +1,623 @@
+总事件数: 20
+
+所有事件详情:
+====================================================================================================
+
+事件 1:
+{
+  "timestamp": "2025-12-23T23:07:28.581",
+  "event_type": "created",
+  "file_path": "C:\\Users\\zbn20\\AppData\\Local\\Temp\\de6ee2de-1034-4dbf-a0a5-ef15aa7cfb38.tmp",
+  "file_name": "de6ee2de-1034-4dbf-a0a5-ef15aa7cfb38.tmp",
+  "file_size": 0,
+  "file_extension": ".tmp",
+  "process_info": {
+    "pid": 18904,
+    "process_name": "chrome.exe",
+    "process_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "cmdline": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+  },
+  "window_info": {
+    "window_handle": "0x10602",
+    "window_title": "豆包 - 字节跳动旗下 AI 智能助手 - Google Chrome",
+    "window_class": "Chrome_WidgetWin_1"
+  },
+  "user_info": {
+    "username": "zbn20",
+    "hostname": "zbn"
+  },
+  "disk_info": {
+    "drive_letter": "C:",
+    "disk_type": "Fixed"
+  },
+  "app_name": "豆包"
+}
+----------------------------------------------------------------------------------------------------
+
+事件 2:
+{
+  "timestamp": "2025-12-23T23:07:28.581",
+  "event_type": "created",
+  "file_path": "C:\\Users\\zbn20\\AppData\\Local\\Temp\\a17e7b3c-e24f-4384-9f10-87a8282657d8.tmp",
+  "file_name": "a17e7b3c-e24f-4384-9f10-87a8282657d8.tmp",
+  "file_size": 0,
+  "file_extension": ".tmp",
+  "process_info": {
+    "pid": 18904,
+    "process_name": "chrome.exe",
+    "process_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "cmdline": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+  },
+  "window_info": {
+    "window_handle": "0x10602",
+    "window_title": "豆包 - 字节跳动旗下 AI 智能助手 - Google Chrome",
+    "window_class": "Chrome_WidgetWin_1"
+  },
+  "user_info": {
+    "username": "zbn20",
+    "hostname": "zbn"
+  },
+  "disk_info": {
+    "drive_letter": "C:",
+    "disk_type": "Fixed"
+  },
+  "app_name": "豆包"
+}
+----------------------------------------------------------------------------------------------------
+
+事件 3:
+{
+  "timestamp": "2025-12-23T23:07:28.582",
+  "event_type": "modified",
+  "file_path": "C:\\Users\\zbn20\\AppData\\Local\\Temp\\de6ee2de-1034-4dbf-a0a5-ef15aa7cfb38.tmp",
+  "file_name": "de6ee2de-1034-4dbf-a0a5-ef15aa7cfb38.tmp",
+  "file_size": 0,
+  "file_extension": ".tmp",
+  "process_info": {
+    "pid": 18904,
+    "process_name": "chrome.exe",
+    "process_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "cmdline": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+  },
+  "window_info": {
+    "window_handle": "0x10602",
+    "window_title": "豆包 - 字节跳动旗下 AI 智能助手 - Google Chrome",
+    "window_class": "Chrome_WidgetWin_1"
+  },
+  "user_info": {
+    "username": "zbn20",
+    "hostname": "zbn"
+  },
+  "disk_info": {
+    "drive_letter": "C:",
+    "disk_type": "Fixed"
+  },
+  "app_name": "豆包"
+}
+----------------------------------------------------------------------------------------------------
+
+事件 4:
+{
+  "timestamp": "2025-12-23T23:07:28.583",
+  "event_type": "modified",
+  "file_path": "C:\\Users\\zbn20\\AppData\\Local\\Temp\\a17e7b3c-e24f-4384-9f10-87a8282657d8.tmp",
+  "file_name": "a17e7b3c-e24f-4384-9f10-87a8282657d8.tmp",
+  "file_size": 0,
+  "file_extension": ".tmp",
+  "process_info": {
+    "pid": 18904,
+    "process_name": "chrome.exe",
+    "process_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "cmdline": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+  },
+  "window_info": {
+    "window_handle": "0x10602",
+    "window_title": "豆包 - 字节跳动旗下 AI 智能助手 - Google Chrome",
+    "window_class": "Chrome_WidgetWin_1"
+  },
+  "user_info": {
+    "username": "zbn20",
+    "hostname": "zbn"
+  },
+  "disk_info": {
+    "drive_letter": "C:",
+    "disk_type": "Fixed"
+  },
+  "app_name": "豆包"
+}
+----------------------------------------------------------------------------------------------------
+
+事件 5:
+{
+  "timestamp": "2025-12-23T23:07:32.808",
+  "event_type": "modified",
+  "file_path": "C:\\Users\\zbn20\\Desktop\\实习报告.doc",
+  "file_name": "实习报告.doc",
+  "file_size": 131272,
+  "file_extension": ".doc",
+  "process_info": {
+    "pid": 18904,
+    "process_name": "chrome.exe",
+    "process_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "cmdline": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+  },
+  "window_info": {
+    "window_handle": "0x10602",
+    "window_title": "豆包 - 字节跳动旗下 AI 智能助手 - Google Chrome",
+    "window_class": "Chrome_WidgetWin_1"
+  },
+  "user_info": {
+    "username": "zbn20",
+    "hostname": "zbn"
+  },
+  "disk_info": {
+    "drive_letter": "C:",
+    "disk_type": "Fixed"
+  },
+  "app_name": "豆包"
+}
+----------------------------------------------------------------------------------------------------
+
+事件 6:
+{
+  "timestamp": "2025-12-23T23:07:34.485",
+  "event_type": "modified",
+  "file_path": "C:\\Users\\zbn20\\AppData\\Local\\Temp\\5913c97c-f98e-4858-ad32-8171d9ac37c1.tmp",
+  "file_name": "5913c97c-f98e-4858-ad32-8171d9ac37c1.tmp",
+  "file_size": 9251194,
+  "file_extension": ".tmp",
+  "process_info": {
+    "pid": 18904,
+    "process_name": "chrome.exe",
+    "process_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "cmdline": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+  },
+  "window_info": {
+    "window_handle": "0x10602",
+    "window_title": "豆包 - 字节跳动旗下 AI 智能助手 - Google Chrome",
+    "window_class": "Chrome_WidgetWin_1"
+  },
+  "user_info": {
+    "username": "zbn20",
+    "hostname": "zbn"
+  },
+  "disk_info": {
+    "drive_letter": "C:",
+    "disk_type": "Fixed"
+  },
+  "app_name": "豆包"
+}
+----------------------------------------------------------------------------------------------------
+
+事件 7:
+{
+  "timestamp": "2025-12-23T23:12:01.899",
+  "event_type": "modified",
+  "file_path": "C:\\Users\\zbn20\\Videos\\2、模板--学生实习报告书--数字传播工程项目综合实践--2025-2026-1.doc",
+  "file_name": "2、模板--学生实习报告书--数字传播工程项目综合实践--2025-2026-1.doc",
+  "file_size": 131268,
+  "file_extension": ".doc",
+  "process_info": {
+    "pid": 9888,
+    "process_name": "msedge.exe",
+    "process_path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+    "cmdline": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe --no-startup-window"
+  },
+  "window_info": {
+    "window_handle": "0x30572",
+    "window_title": "文件监控录制系统 和另外 9 个页面 - 个人 - Microsoft​ Edge",
+    "window_class": "Chrome_WidgetWin_1"
+  },
+  "user_info": {
+    "username": "zbn20",
+    "hostname": "zbn"
+  },
+  "disk_info": {
+    "drive_letter": "C:",
+    "disk_type": "Fixed"
+  }
+}
+----------------------------------------------------------------------------------------------------
+
+事件 8:
+{
+  "timestamp": "2025-12-23T23:12:05.275",
+  "event_type": "modified",
+  "file_path": "C:\\Users\\zbn20\\AppData\\Local\\Temp\\414bee22-3ba4-4bfa-885e-77a4c7221974.tmp",
+  "file_name": "414bee22-3ba4-4bfa-885e-77a4c7221974.tmp",
+  "file_size": 12178,
+  "file_extension": ".tmp",
+  "process_info": {
+    "pid": 18904,
+    "process_name": "chrome.exe",
+    "process_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "cmdline": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+  },
+  "window_info": {
+    "window_handle": "0x10602",
+    "window_title": "说AAA公司合同内容 - 豆包 - Google Chrome",
+    "window_class": "Chrome_WidgetWin_1"
+  },
+  "user_info": {
+    "username": "zbn20",
+    "hostname": "zbn"
+  },
+  "disk_info": {
+    "drive_letter": "C:",
+    "disk_type": "Fixed"
+  },
+  "app_name": "豆包"
+}
+----------------------------------------------------------------------------------------------------
+
+事件 9:
+{
+  "timestamp": "2025-12-23T23:12:08.627",
+  "event_type": "created",
+  "file_path": "C:\\Users\\zbn20\\AppData\\Local\\Temp\\fb3dcc9f-2f1d-4e4f-ae8c-170debf0a461.tmp",
+  "file_name": "fb3dcc9f-2f1d-4e4f-ae8c-170debf0a461.tmp",
+  "file_size": 0,
+  "file_extension": ".tmp",
+  "process_info": {
+    "pid": 18904,
+    "process_name": "chrome.exe",
+    "process_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "cmdline": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+  },
+  "window_info": {
+    "window_handle": "0x10602",
+    "window_title": "豆包 - 字节跳动旗下 AI 智能助手 - Google Chrome",
+    "window_class": "Chrome_WidgetWin_1"
+  },
+  "user_info": {
+    "username": "zbn20",
+    "hostname": "zbn"
+  },
+  "disk_info": {
+    "drive_letter": "C:",
+    "disk_type": "Fixed"
+  },
+  "app_name": "豆包"
+}
+----------------------------------------------------------------------------------------------------
+
+事件 10:
+{
+  "timestamp": "2025-12-23T23:12:08.630",
+  "event_type": "modified",
+  "file_path": "C:\\Users\\zbn20\\AppData\\Local\\Temp\\fb3dcc9f-2f1d-4e4f-ae8c-170debf0a461.tmp",
+  "file_name": "fb3dcc9f-2f1d-4e4f-ae8c-170debf0a461.tmp",
+  "file_size": 0,
+  "file_extension": ".tmp",
+  "process_info": {
+    "pid": 18904,
+    "process_name": "chrome.exe",
+    "process_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "cmdline": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+  },
+  "window_info": {
+    "window_handle": "0x10602",
+    "window_title": "豆包 - 字节跳动旗下 AI 智能助手 - Google Chrome",
+    "window_class": "Chrome_WidgetWin_1"
+  },
+  "user_info": {
+    "username": "zbn20",
+    "hostname": "zbn"
+  },
+  "disk_info": {
+    "drive_letter": "C:",
+    "disk_type": "Fixed"
+  },
+  "app_name": "豆包"
+}
+----------------------------------------------------------------------------------------------------
+
+事件 11:
+{
+  "timestamp": "2025-12-23T23:12:08.630",
+  "event_type": "created",
+  "file_path": "C:\\Users\\zbn20\\AppData\\Local\\Temp\\b09589f6-c340-4cc1-852e-e901d525b8c5.tmp",
+  "file_name": "b09589f6-c340-4cc1-852e-e901d525b8c5.tmp",
+  "file_size": 0,
+  "file_extension": ".tmp",
+  "process_info": {
+    "pid": 18904,
+    "process_name": "chrome.exe",
+    "process_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "cmdline": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+  },
+  "window_info": {
+    "window_handle": "0x10602",
+    "window_title": "豆包 - 字节跳动旗下 AI 智能助手 - Google Chrome",
+    "window_class": "Chrome_WidgetWin_1"
+  },
+  "user_info": {
+    "username": "zbn20",
+    "hostname": "zbn"
+  },
+  "disk_info": {
+    "drive_letter": "C:",
+    "disk_type": "Fixed"
+  },
+  "app_name": "豆包"
+}
+----------------------------------------------------------------------------------------------------
+
+事件 12:
+{
+  "timestamp": "2025-12-23T23:12:08.631",
+  "event_type": "modified",
+  "file_path": "C:\\Users\\zbn20\\AppData\\Local\\Temp\\b09589f6-c340-4cc1-852e-e901d525b8c5.tmp",
+  "file_name": "b09589f6-c340-4cc1-852e-e901d525b8c5.tmp",
+  "file_size": 0,
+  "file_extension": ".tmp",
+  "process_info": {
+    "pid": 18904,
+    "process_name": "chrome.exe",
+    "process_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "cmdline": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+  },
+  "window_info": {
+    "window_handle": "0x10602",
+    "window_title": "豆包 - 字节跳动旗下 AI 智能助手 - Google Chrome",
+    "window_class": "Chrome_WidgetWin_1"
+  },
+  "user_info": {
+    "username": "zbn20",
+    "hostname": "zbn"
+  },
+  "disk_info": {
+    "drive_letter": "C:",
+    "disk_type": "Fixed"
+  },
+  "app_name": "豆包"
+}
+----------------------------------------------------------------------------------------------------
+
+事件 13:
+{
+  "timestamp": "2025-12-23T23:12:26.696",
+  "event_type": "deleted",
+  "file_path": "C:\\Users\\zbn20\\AppData\\Local\\Temp\\c12fce98-2ce0-44fb-9031-1f4571ec0c70.tmp",
+  "file_name": "c12fce98-2ce0-44fb-9031-1f4571ec0c70.tmp",
+  "file_size": 0,
+  "file_extension": ".tmp",
+  "process_info": {
+    "pid": 18904,
+    "process_name": "chrome.exe",
+    "process_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "cmdline": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+  },
+  "window_info": {
+    "window_handle": "0x10602",
+    "window_title": "3.2 ScreenGuard论文 - 飞书云文档 - Google Chrome",
+    "window_class": "Chrome_WidgetWin_1"
+  },
+  "user_info": {
+    "username": "zbn20",
+    "hostname": "zbn"
+  },
+  "disk_info": {
+    "drive_letter": "C:",
+    "disk_type": "Fixed"
+  },
+  "app_name": "飞书"
+}
+----------------------------------------------------------------------------------------------------
+
+事件 14:
+{
+  "timestamp": "2025-12-23T23:12:42.633",
+  "event_type": "modified",
+  "file_path": "D:\\test\\AAA公司服务合作合同.docx",
+  "file_name": "AAA公司服务合作合同.docx",
+  "file_size": 12297,
+  "file_extension": ".docx",
+  "process_info": {
+    "pid": 9888,
+    "process_name": "msedge.exe",
+    "process_path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+    "cmdline": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe --no-startup-window"
+  },
+  "window_info": {
+    "window_handle": "0x30572",
+    "window_title": "豆包 - 字节跳动旗下 AI 智能助手 和另外 9 个页面 - 个人 - Microsoft​ Edge",
+    "window_class": "Chrome_WidgetWin_1"
+  },
+  "user_info": {
+    "username": "zbn20",
+    "hostname": "zbn"
+  },
+  "disk_info": {
+    "drive_letter": "D:",
+    "disk_type": "Fixed"
+  },
+  "app_name": "豆包"
+}
+----------------------------------------------------------------------------------------------------
+
+事件 15:
+{
+  "timestamp": "2025-12-23T23:12:43.112",
+  "event_type": "modified",
+  "file_path": "C:\\Users\\zbn20\\AppData\\Local\\Temp\\819f3008-71c8-4464-8b69-b3ff50b346b4.tmp",
+  "file_name": "819f3008-71c8-4464-8b69-b3ff50b346b4.tmp",
+  "file_size": 29492,
+  "file_extension": ".tmp",
+  "process_info": {
+    "pid": 9888,
+    "process_name": "msedge.exe",
+    "process_path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+    "cmdline": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe --no-startup-window"
+  },
+  "window_info": {
+    "window_handle": "0x30572",
+    "window_title": "豆包 - 字节跳动旗下 AI 智能助手 和另外 9 个页面 - 个人 - Microsoft​ Edge",
+    "window_class": "Chrome_WidgetWin_1"
+  },
+  "user_info": {
+    "username": "zbn20",
+    "hostname": "zbn"
+  },
+  "disk_info": {
+    "drive_letter": "C:",
+    "disk_type": "Fixed"
+  },
+  "app_name": "豆包"
+}
+----------------------------------------------------------------------------------------------------
+
+事件 16:
+{
+  "timestamp": "2025-12-23T23:18:14.405",
+  "event_type": "created",
+  "file_path": "C:\\Users\\zbn20\\AppData\\Local\\Temp\\25b95137-2d12-415b-a7e3-0dbdc0746641.tmp",
+  "file_name": "25b95137-2d12-415b-a7e3-0dbdc0746641.tmp",
+  "file_size": 0,
+  "file_extension": ".tmp",
+  "process_info": {
+    "pid": 9888,
+    "process_name": "msedge.exe",
+    "process_path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+    "cmdline": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe --no-startup-window"
+  },
+  "window_info": {
+    "window_handle": "0x30572",
+    "window_title": "豆包 - 字节跳动旗下 AI 智能助手 和另外 10 个页面 - 个人 - Microsoft​ Edge",
+    "window_class": "Chrome_WidgetWin_1"
+  },
+  "user_info": {
+    "username": "zbn20",
+    "hostname": "zbn"
+  },
+  "disk_info": {
+    "drive_letter": "C:",
+    "disk_type": "Fixed"
+  },
+  "app_name": "豆包"
+}
+----------------------------------------------------------------------------------------------------
+
+事件 17:
+{
+  "timestamp": "2025-12-23T23:18:14.406",
+  "event_type": "modified",
+  "file_path": "C:\\Users\\zbn20\\AppData\\Local\\Temp\\25b95137-2d12-415b-a7e3-0dbdc0746641.tmp",
+  "file_name": "25b95137-2d12-415b-a7e3-0dbdc0746641.tmp",
+  "file_size": 0,
+  "file_extension": ".tmp",
+  "process_info": {
+    "pid": 9888,
+    "process_name": "msedge.exe",
+    "process_path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+    "cmdline": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe --no-startup-window"
+  },
+  "window_info": {
+    "window_handle": "0x30572",
+    "window_title": "豆包 - 字节跳动旗下 AI 智能助手 和另外 10 个页面 - 个人 - Microsoft​ Edge",
+    "window_class": "Chrome_WidgetWin_1"
+  },
+  "user_info": {
+    "username": "zbn20",
+    "hostname": "zbn"
+  },
+  "disk_info": {
+    "drive_letter": "C:",
+    "disk_type": "Fixed"
+  },
+  "app_name": "豆包"
+}
+----------------------------------------------------------------------------------------------------
+
+事件 18:
+{
+  "timestamp": "2025-12-23T23:18:14.407",
+  "event_type": "created",
+  "file_path": "C:\\Users\\zbn20\\AppData\\Local\\Temp\\245bf7fc-2e31-417a-a708-5e98bc8201da.tmp",
+  "file_name": "245bf7fc-2e31-417a-a708-5e98bc8201da.tmp",
+  "file_size": 0,
+  "file_extension": ".tmp",
+  "process_info": {
+    "pid": 9888,
+    "process_name": "msedge.exe",
+    "process_path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+    "cmdline": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe --no-startup-window"
+  },
+  "window_info": {
+    "window_handle": "0x30572",
+    "window_title": "豆包 - 字节跳动旗下 AI 智能助手 和另外 10 个页面 - 个人 - Microsoft​ Edge",
+    "window_class": "Chrome_WidgetWin_1"
+  },
+  "user_info": {
+    "username": "zbn20",
+    "hostname": "zbn"
+  },
+  "disk_info": {
+    "drive_letter": "C:",
+    "disk_type": "Fixed"
+  },
+  "app_name": "豆包"
+}
+----------------------------------------------------------------------------------------------------
+
+事件 19:
+{
+  "timestamp": "2025-12-23T23:18:14.407",
+  "event_type": "modified",
+  "file_path": "C:\\Users\\zbn20\\AppData\\Local\\Temp\\245bf7fc-2e31-417a-a708-5e98bc8201da.tmp",
+  "file_name": "245bf7fc-2e31-417a-a708-5e98bc8201da.tmp",
+  "file_size": 0,
+  "file_extension": ".tmp",
+  "process_info": {
+    "pid": 9888,
+    "process_name": "msedge.exe",
+    "process_path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+    "cmdline": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe --no-startup-window"
+  },
+  "window_info": {
+    "window_handle": "0x30572",
+    "window_title": "豆包 - 字节跳动旗下 AI 智能助手 和另外 10 个页面 - 个人 - Microsoft​ Edge",
+    "window_class": "Chrome_WidgetWin_1"
+  },
+  "user_info": {
+    "username": "zbn20",
+    "hostname": "zbn"
+  },
+  "disk_info": {
+    "drive_letter": "C:",
+    "disk_type": "Fixed"
+  },
+  "app_name": "豆包"
+}
+----------------------------------------------------------------------------------------------------
+
+事件 20:
+{
+  "timestamp": "2025-12-23T23:26:55.488",
+  "event_type": "deleted",
+  "file_path": "C:\\Users\\zbn20\\AppData\\Local\\Temp\\1445be63-3040-428e-9db6-1df515e0611a.tmp",
+  "file_name": "1445be63-3040-428e-9db6-1df515e0611a.tmp",
+  "file_size": 0,
+  "file_extension": ".tmp",
+  "process_info": {
+    "pid": 9888,
+    "process_name": "msedge.exe",
+    "process_path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+    "cmdline": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe --no-startup-window"
+  },
+  "window_info": {
+    "window_handle": "0x30572",
+    "window_title": "新对话 - 豆包 和另外 3 个页面 - 个人 - Microsoft​ Edge",
+    "window_class": "Chrome_WidgetWin_1"
+  },
+  "user_info": {
+    "username": "zbn20",
+    "hostname": "zbn"
+  },
+  "disk_info": {
+    "drive_letter": "C:",
+    "disk_type": "Fixed"
+  },
+  "app_name": "豆包"
+}
+----------------------------------------------------------------------------------------------------
