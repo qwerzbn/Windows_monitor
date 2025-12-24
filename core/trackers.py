@@ -2,8 +2,7 @@
 import time
 from datetime import datetime
 import psutil
-import win32gui
-import win32process
+from core.platform import get_platform
 
 class ProcessTracker:
     """进程追踪器 - 获取文件操作的进程信息"""
@@ -15,13 +14,12 @@ class ProcessTracker:
 
     def get_process_by_file(self, file_path):
         """通过文件路径获取操作进程（简化版）"""
-        # 注意: 完整的文件句柄追踪需要复杂的Windows API调用
+        # 注意: 完整的文件句柄追踪需要复杂的平台API调用
         # 这里返回当前前台进程作为近似
         try:
-            hwnd = win32gui.GetForegroundWindow()
-            if hwnd:
-                _, pid = win32process.GetWindowThreadProcessId(hwnd)
-                return self._get_process_info(pid)
+            active_info = get_platform().get_active_window()
+            if active_info and active_info.get('pid'):
+                return self._get_process_info(active_info['pid'])
         except Exception:
             pass
         return None
@@ -73,51 +71,39 @@ class WindowSpy:
     def get_active_window_info(self):
         """获取当前前台窗口的详细信息"""
         try:
-            hwnd = win32gui.GetForegroundWindow()
-            if not hwnd:
+            # 使用平台抽象层获取窗口信息
+            active_info = get_platform().get_active_window()
+            if not active_info:
+                if self.stats:
+                    self.stats.record_cache_miss()
                 return None
 
-            now = time.time()
-            if hwnd in self._cache:
-                timestamp, data = self._cache[hwnd]
-                if now - timestamp < self._cache_ttl:
-                    if self.stats:
-                        self.stats.record_cache_hit()
-                    return data
-
-            if self.stats:
-                self.stats.record_cache_miss()
-
-            window_title = win32gui.GetWindowText(hwnd)
-            class_name = win32gui.GetClassName(hwnd)
-            _, pid = win32process.GetWindowThreadProcessId(hwnd)
-
-            process_name = "Unknown"
-            process_path = "Unknown"
-            username = "Unknown"
-            cmdline = ""
+            # 简单的缓存策略
+            # 注意：这里我们无法通过句柄缓存，因为Mac平台可能不返回句柄
+            # 但我们可以缓存最近一次的结果作为短时间内的快照（如果需要）
             
-            try:
-                proc = psutil.Process(pid)
-                process_name = proc.name()
-                process_path = proc.exe()
-                username = proc.username()
-                cmdline = " ".join(proc.cmdline()) if proc.cmdline() else ""
-            except (psutil.NoSuchProcess, psutil.AccessDenied):
-                pass
-
+            # 构建标准返回格式
             info = {
-                "window_handle": hex(hwnd),
-                "window_title": window_title,
-                "window_class": class_name,
-                "pid": pid,
-                "process_name": process_name,
-                "process_path": process_path,
-                "username": username,
-                "cmdline": cmdline
+                "window_handle": str(active_info.get("hwnd", 0)),
+                "window_title": active_info.get("title", ""),
+                "window_class": active_info.get("class", ""),
+                "pid": active_info.get("pid", 0),
+                "process_name": active_info.get("process", "Unknown"),
+                "process_path": "",
+                "username": "Unknown",
+                "cmdline": ""
             }
+            
+            # 补充进程详情
+            if info["pid"]:
+                try:
+                    proc = psutil.Process(info["pid"])
+                    info["process_path"] = proc.exe()
+                    info["username"] = proc.username()
+                    info["cmdline"] = " ".join(proc.cmdline())
+                except:
+                    pass
 
-            self._cache[hwnd] = (now, info)
             return info
 
         except Exception as e:

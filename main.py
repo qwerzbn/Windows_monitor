@@ -7,28 +7,29 @@ import os
 import sys
 import socket
 import traceback
-import win32api
 from watchdog.observers import Observer
 
+from core.platform import get_platform
 from core.config import ConfigManager
-from core.utils import get_drives, check_admin_rights
+from core.utils import get_drives, check_admin_rights, get_current_user
 from core.stats import StatisticsCollector
 from core.trackers import ProcessTracker, WindowSpy
 from core.log_manager import ErrorLogger, LogEngine
 from core.processor import EventBatchProcessor
 from core.monitor import MonitorHandler
 from core.upload_detector import UploadDetector
-from core.file_dialog_detector import get_file_dialog_detector
 from core.browser_file_monitor import get_browser_file_monitor
 
 
 def main():
     print("\n" + "=" * 100)
-    print(" [MONITOR] Windows File Monitoring System v3.0")
+    print(" [MONITOR] File Monitoring System v3.0")
     print("=" * 100 + "\n")
 
-    if not check_admin_rights():
-        print("[WARNING] Not running as administrator")
+    platform = get_platform()
+
+    if not platform.is_admin():
+        print("[WARNING] Not running as administrator/root")
         print("          Some system directories may not be monitored\n")
 
     config_mgr = ConfigManager()
@@ -47,18 +48,12 @@ def main():
     else:
         print("[UPLOAD] Upload detection: Disabled")
     
-    # 检查管理员权限（重要！）
-    import ctypes
-    try:
-        is_admin = ctypes.windll.shell32.IsUserAnAdmin()
-        if is_admin:
-            print("✅ [ADMIN] 以管理员权限运行")
-        else:
-            print("⚠️  [ADMIN] 未以管理员权限运行!")
-            print("⚠️  [ADMIN] BrowserFileMonitor 可能无法检测文件访问")
-            print("⚠️  [ADMIN] 建议使用 start_admin.bat 以管理员身份启动")
-    except Exception:
-        print("⚠️  [ADMIN] 无法检查管理员权限")
+    # Check admin rights
+    if platform.is_admin():
+        print("✅ [ADMIN] Running with elevated privileges")
+    else:
+        print("⚠️  [ADMIN] Running with standard privileges")
+        print("⚠️  [ADMIN] Some monitoring features might be restricted")
     
     
     try:
@@ -83,20 +78,17 @@ def main():
         upload_detector
     )
     
-    # Initialize FileDialogDetector with event callback AFTER MonitorHandler
-    try:
-        file_dialog_detector = get_file_dialog_detector(event_callback=batch_processor.add_event)
-        file_dialog_detector.start_monitoring(interval=0.5)
+    # Initialize File Dialog Detector via Platform
+    if platform.start_file_dialog_monitor(batch_processor.add_event):
         print("[FILE_DIALOG] File dialog detection: Enabled")
-    except Exception as e:
-        print(f"[FILE_DIALOG] Failed to start: {e}")
-        file_dialog_detector = None
+    else:
+        print("[FILE_DIALOG] File dialog detection: Disabled/Not Supported")
 
     observer = Observer()
 
     drives = get_drives()
-    print(f"[DRIVES] Detected drives: {', '.join(drives)}")
-    print(f"[USER] Current user: {win32api.GetUserName()}")
+    print(f"[DRIVES] Detected roots/drives: {', '.join(drives)}")
+    print(f"[USER] Current user: {get_current_user()}")
     print(f"[HOST] Hostname: {socket.gethostname()}")
     print(f"[LOGS] Log directory: {os.path.abspath(logger_engine.log_dir)}")
     print(f"[ERROR] Error log: {os.path.abspath(error_logger.error_log_file)}")

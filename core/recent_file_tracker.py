@@ -16,10 +16,13 @@ class RecentFileTracker:
         self.tracked_directories = [
             "D:\\code\\win_monitor\\test",  # 用户文件位置
             "D:\\test",
-            str(Path.home() / "Desktop"),
-            str(Path.home() / "Documents"),
-            str(Path.home() / "Downloads"),
         ]
+        
+        # 添加用户标准目录
+        home = Path.home()
+        common_dirs = ["Desktop", "Documents", "Downloads"]
+        for d in common_dirs:
+            self.tracked_directories.append(str(home / d))
         
     def scan_recent_files(self, seconds=10):
         """

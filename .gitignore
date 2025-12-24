@@ -69,5 +69,4 @@ test/
 *.swp
 .cache/
 start_admin.bat
-web_server.py
 @AutomationLog.txt

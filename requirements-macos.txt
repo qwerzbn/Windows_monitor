@@ -1,0 +1,8 @@
+
+Flask>=2.3.0
+Flask-CORS>=4.0.0
+watchdog>=3.0.0
+Pillow>=10.0.0
+psutil>=5.9.0
+# MacOS specific dependencies can be added here
+# pyobjc-framework-Quartz  # Optional for better window tracking
